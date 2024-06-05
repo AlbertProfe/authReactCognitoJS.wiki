@@ -579,4 +579,7 @@ export default ConfirmUserPage;
 
 ![image](https://github.com/AlbertProfe/Chat/assets/20115148/d8314955-9f3f-4213-8c0c-718d75923e09)
 
+Resend code
+
+![image](https://github.com/AlbertProfe/authReactCognitoJS/assets/20115148/14b46e47-b31c-4155-a191-6c3f6192a547)
 
