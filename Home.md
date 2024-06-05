@@ -119,7 +119,9 @@ We will create a **React single page application** where we can test:
 
 - user `sign-up`,
 - `confirmation`,
-- `sign-in`
+- `sign-in`,
+- `forgot password`,
+- `resend code`
 - and `log-out`.
 
 This example application demonstrates some basic functions of **Amazon Cognito user pools**.
@@ -130,7 +132,8 @@ You also would clone these repos:
 
 - [code github TS](https://github.com/AlbertProfe/authReactCognito): basic version with TypeScript
 - [code github JS](https://github.com/AlbertProfe/authReactCognitoJS/tree/072e043a0908c4ec566d2a200ade5cfc60c6a7ba): basic version with JS
-- [code github JS](https://github.com/AlbertProfe/authReactCognitoJS/tree/a2bc8e644410d6a88a9f57878169eb291a74e8ec): basic version with JS **Forgot password feature**
+- [code github JS](https://github.com/AlbertProfe/authReactCognitoJS/tree/a2bc8e644410d6a88a9f57878169eb291a74e8ec): basic version with JS and **Forgot password feature**
+- [code github JS](https://github.com/AlbertProfe/authReactCognitoJS/tree/455c7cf1a42252f0fc406c8b9d30adf90b9535df): basic version with JS, forgot password feature and **Resend CODE**
 
 ### Dependencies
 
