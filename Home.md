@@ -7,6 +7,7 @@
 - [Choose an Amazon Cognito authentication flow for enterprise applications](https://docs.aws.amazon.com/prescriptive-guidance/latest/patterns/choose-an-amazon-cognito-authentication-flow-for-enterprise-applications.html)
 - [How authentication works with Amazon Cognito user pools and identity pools](https://docs.aws.amazon.com/cognito/latest/developerguide/cognito-how-to-authenticate.html)
 - [Common Amazon Cognito scenarios](https://docs.aws.amazon.com/cognito/latest/developerguide/cognito-scenarios.html#scenario-backend)
+- [Should I use the hosted UI or create a custom UI in Amazon Cognito?](https://aws.amazon.com/blogs/security/use-the-hosted-ui-or-create-a-custom-ui-in-amazon-cognito/)
 
 ![authentication-api](https://github.com/AlbertProfe/Chat/assets/20115148/611d0611-642a-4ad6-a7b0-2e33efd4a4e8)
 
