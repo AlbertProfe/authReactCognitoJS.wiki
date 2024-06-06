@@ -1,11 +1,24 @@
 
 # Custom Login React TS Cognito & Identity Pool User
 
+# What is Amazon Cognito
+
+- [What is Amazon Cognito?](https://docs.aws.amazon.com/cognito/latest/developerguide/what-is-amazon-cognito.html)
+- [How authentication works with Amazon Cognito user pools and identity pools](https://docs.aws.amazon.com/cognito/latest/developerguide/cognito-how-to-authenticate.html)
+
+**Amazon Cognito is an identity platform for web and mobile apps**.
+
+> It’s a user directory, an authentication server, and an authorization service for OAuth 2.0 access tokens and AWS credentials.
+
+With Amazon Cognito, you can authenticate and authorize users from the built-in user directory, from your enterprise directory, and from consumer identity providers like Google and Facebook.
+
+![image](https://github.com/AlbertProfe/authReactCognitoJS/assets/20115148/24099659-5596-44ac-8f89-e4dbe7149bdf)
+
+
 # Flow
 
 - [User pool authentication flow](https://docs.aws.amazon.com/cognito/latest/developerguide/amazon-cognito-user-pools-authentication-flow.html)
 - [Choose an Amazon Cognito authentication flow for enterprise applications](https://docs.aws.amazon.com/prescriptive-guidance/latest/patterns/choose-an-amazon-cognito-authentication-flow-for-enterprise-applications.html)
-- [How authentication works with Amazon Cognito user pools and identity pools](https://docs.aws.amazon.com/cognito/latest/developerguide/cognito-how-to-authenticate.html)
 - [Common Amazon Cognito scenarios](https://docs.aws.amazon.com/cognito/latest/developerguide/cognito-scenarios.html#scenario-backend)
 - [Should I use the hosted UI or create a custom UI in Amazon Cognito?](https://aws.amazon.com/blogs/security/use-the-hosted-ui-or-create-a-custom-ui-in-amazon-cognito/)
 
