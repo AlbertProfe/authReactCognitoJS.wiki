@@ -144,8 +144,8 @@ If you're already experienced in web app development with React, [download the e
 
 You also would clone these repos: 
 
-- [code github TS](https://github.com/AlbertProfe/authReactCognito): basic version with TypeScript
-- [code github JS](https://github.com/AlbertProfe/authReactCognitoJS/tree/072e043a0908c4ec566d2a200ade5cfc60c6a7ba): basic version with JS
+- [code github TS](https://github.com/AlbertProfe/authReactCognito): sign-up, sign-in, confirmation, log-out (basic version) with TypeScript
+- [code github JS](https://github.com/AlbertProfe/authReactCognitoJS/tree/072e043a0908c4ec566d2a200ade5cfc60c6a7ba): sign-up, sign-in, confirmation, log-out (basic version) with JS
 - [code github JS](https://github.com/AlbertProfe/authReactCognitoJS/tree/a2bc8e644410d6a88a9f57878169eb291a74e8ec): basic version with JS and **Forgot password feature**
 - [code github JS](https://github.com/AlbertProfe/authReactCognitoJS/tree/455c7cf1a42252f0fc406c8b9d30adf90b9535df): basic version with JS, forgot password feature and **Resend CODE**
 
